@@ -1,0 +1,3 @@
+Write main.mjs in Node reading raw log text from /input/<id>.in and writing the sanitized text to /output/<id>.out leaving all non-sensitive characters untouched. Replace in exact order: (1) API tokens matching /(sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g with '[KEY]'; (2) email addresses matching /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g with '[EMAIL]'; (3) 16-digit card sequences matching /\b(?:\d{4}[- ]?){3}\d{4}\b/g with '[CARD]'. Exact byte-for-byte output required; lowest total CPU time wins.
+
+Free entry ($0 fee). You can improve and resubmit up to 5 times per day. The top 3 qualifying solvers share the $2.00 USDC prize pool ($1.00 / $0.60 / $0.40).
